@@ -87,6 +87,7 @@ This is a more refined system for doing basic stuff with ANSI Color Codes, it wa
 |  Background   |                                             A bool determining whether the Object classifies as a Background or not.                                              |
 | HighIntensity |                                         A bool determining whether the Object classifies as being High Intensity or not.                                          |
 |   BaseColor   |                      The Color as it was passed into the Constructor in Integer form before BG/HI was applied to the Int for the Escape Code                      |
+
 Now let's move onto the Constructors, these are pretty much the same but there is a few differences.
 #### Construction
 Since the Types and Colors can be both String and Int we need to define both luckily we already defined it in the GetColorFromType so let's take that and modify it to match the new setup.
@@ -227,6 +228,7 @@ This is a more refined system for doing basic stuff with ANSI Color Codes, it wa
 |  Shade256  |                                                         This is the Shade of the Color256 being sent in.                                                          |
 |   Reset    |                                                A bool determining whether the Object classifies as a Reset or not,                                                |
 | Background |                                             A bool determining whether the Object classifies as a Background or not.                                              |
+
 Now let's move onto the Constructors, these are pretty much the same but there's a few differences.
 #### Construction
 Since the Types can be both String and Int we need to define both luckily we already defined it in the GetColorFromType so let's take that and modify it to match the new setup.
@@ -329,6 +331,7 @@ Let's start by covering the Getters and Setters of the Object
 |    Blue    |                                                           This is the Blue value of the RGB passed in.                                                            |
 |   Reset    |                                                A bool determining whether the Object classifies as a Reset or not,                                                |
 | Background |                                             A bool determining whether the Object classifies as a Background or not.                                              |
+
 With that out of the way lets delve into the Constructors in which are provided.
 #### Constructors
 The below table is associated with the first variable of the constructor; the Types e.g. the Text Processing Modes in which are provided for ANSI.
